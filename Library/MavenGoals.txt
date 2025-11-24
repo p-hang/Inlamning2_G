@@ -1,0 +1,3 @@
+1. Compile:
+Jag kör compile genom Intellij, inuti Lifecycle -> compile
+Den kommandolen kompilerar källkoden i src/main/java och skapa .class filer i target.
