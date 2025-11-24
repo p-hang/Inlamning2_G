@@ -1,3 +1,7 @@
 1. Compile:
 Jag kör compile genom Intellij, inuti Lifecycle -> compile
 Den kommandolen kompilerar källkoden i src/main/java och skapa .class filer i target.
+2. Clean:
+Jag kör clean genom maven project av Intellij, under Lifecycle, kör clean.
+Den här kommandoren tog bort katalog target, då tog den bort alla class filerna också.
+
