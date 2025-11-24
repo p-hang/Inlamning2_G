@@ -1,0 +1,49 @@
+@options
+@packages
+-encoding
+'UTF-8'
+-protected
+-source
+'21'
+-sourcepath
+'C:/Users/Hang Phan/yrgo/Utvecklingsverktyg/Inlamning/Library/src/main/java'
+-author
+-bottom
+'Copyright &#169; 2025. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'C:/Users/Hang Phan/yrgo/Utvecklingsverktyg/Inlamning/Library/target/site/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'Library 1.0-SNAPSHOT API'
+-use
+-version
+-windowtitle
+'Library 1.0-SNAPSHOT API'
+se.yrgo.assignment.models
+se.yrgo.assignment.ui
+se.yrgo.assignment.utilities
+C:\Users\Hang Phan\yrgo\Utvecklingsverktyg\Inlamning\Library\src\main\java = 1763581670168
+C:\Users\Hang Phan\yrgo\Utvecklingsverktyg\Inlamning\Library\target\site\apidocs\allclasses-index.html = 1764025310687
+C:\Users\Hang Phan\yrgo\Utvecklingsverktyg\Inlamning\Library\target\site\apidocs\allpackages-index.html = 1764025310693
+C:\Users\Hang Phan\yrgo\Utvecklingsverktyg\Inlamning\Library\target\site\apidocs\copy.svg = 1764025310836
+C:\Users\Hang Phan\yrgo\Utvecklingsverktyg\Inlamning\Library\target\site\apidocs\element-list = 1764025310340
+C:\Users\Hang Phan\yrgo\Utvecklingsverktyg\Inlamning\Library\target\site\apidocs\help-doc.html = 1764025310819
+C:\Users\Hang Phan\yrgo\Utvecklingsverktyg\Inlamning\Library\target\site\apidocs\index-all.html = 1764025310789
+C:\Users\Hang Phan\yrgo\Utvecklingsverktyg\Inlamning\Library\target\site\apidocs\index.html = 1764025310622
+C:\Users\Hang Phan\yrgo\Utvecklingsverktyg\Inlamning\Library\target\site\apidocs\link.svg = 1764025310851
+C:\Users\Hang Phan\yrgo\Utvecklingsverktyg\Inlamning\Library\target\site\apidocs\member-search-index.js = 1764025310712
+C:\Users\Hang Phan\yrgo\Utvecklingsverktyg\Inlamning\Library\target\site\apidocs\module-search-index.js = 1764025310696
+C:\Users\Hang Phan\yrgo\Utvecklingsverktyg\Inlamning\Library\target\site\apidocs\overview-summary.html = 1764025310807
+C:\Users\Hang Phan\yrgo\Utvecklingsverktyg\Inlamning\Library\target\site\apidocs\overview-tree.html = 1764025310613
+C:\Users\Hang Phan\yrgo\Utvecklingsverktyg\Inlamning\Library\target\site\apidocs\package-search-index.js = 1764025310704
+C:\Users\Hang Phan\yrgo\Utvecklingsverktyg\Inlamning\Library\target\site\apidocs\script.js = 1764025310831
+C:\Users\Hang Phan\yrgo\Utvecklingsverktyg\Inlamning\Library\target\site\apidocs\search-page.js = 1764025310865
+C:\Users\Hang Phan\yrgo\Utvecklingsverktyg\Inlamning\Library\target\site\apidocs\search.html = 1764025310797
+C:\Users\Hang Phan\yrgo\Utvecklingsverktyg\Inlamning\Library\target\site\apidocs\search.js = 1764025310859
+C:\Users\Hang Phan\yrgo\Utvecklingsverktyg\Inlamning\Library\target\site\apidocs\serialized-form.html = 1764025310449
+C:\Users\Hang Phan\yrgo\Utvecklingsverktyg\Inlamning\Library\target\site\apidocs\stylesheet.css = 1764025310826
+C:\Users\Hang Phan\yrgo\Utvecklingsverktyg\Inlamning\Library\target\site\apidocs\tag-search-index.js = 1764025310717
+C:\Users\Hang Phan\yrgo\Utvecklingsverktyg\Inlamning\Library\target\site\apidocs\type-search-index.js = 1764025310709

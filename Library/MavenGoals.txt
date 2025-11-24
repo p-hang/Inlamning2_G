@@ -1,7 +1,13 @@
 1. Compile:
 Jag kör compile genom Intellij, inuti Lifecycle -> compile
-Den kommandolen kompilerar källkoden i src/main/java och skapa .class filer i target.
+Den kommandoren kompilerar källkoden i src/main/java och skapa .class filer i target.
 2. Clean:
 Jag kör clean genom maven project av Intellij, under Lifecycle, kör clean.
 Den här kommandoren tog bort katalog target, då tog den bort alla class filerna också.
-
+3. javadoc:
+Jag kör javadoc genom maven project av Intellij, under Plugins -> javadoc -> javadoc:javadoc
+Den här kommandoren skapade en katalog site under target. Därför kör jag javadoc,
+då kommer compile har kört genom också.
+Under site hitta jag en fil index.html, denna fil kan man öppna i en webbläsare
+för att titta på Javadoc som man har skrivit i klasserna.
+4. 

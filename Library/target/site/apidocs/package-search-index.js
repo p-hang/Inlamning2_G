@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"se.yrgo.assignment.models"},{"l":"se.yrgo.assignment.ui"},{"l":"se.yrgo.assignment.utilities"}];updateSearchResults();
