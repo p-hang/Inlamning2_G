@@ -10,4 +10,8 @@ Den här kommandoren skapade en katalog site under target. Därför kör jag jav
 då kommer compile har kört genom också.
 Under site hitta jag en fil index.html, denna fil kan man öppna i en webbläsare
 för att titta på Javadoc som man har skrivit i klasserna.
-4. 
+4. Test:
+Jag kör test genom maven project av Intellij, under Lifecycle, kör test.
+Den här kommando kan kompilera alla java klasser, sent köra alla test som finns.
+Den också skapat en katalog surefire-reports som finns report av alla test cases.
+5. 
