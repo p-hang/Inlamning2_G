@@ -1,17 +1,22 @@
 1. Compile:
-Jag kör compile genom Intellij, inuti Lifecycle -> compile
-Den kommandoren kompilerar källkoden i src/main/java och skapa .class filer i target.
+Jag kör compile genom Intellij, inuti Lifecycle -> compile.
+Den kommandot kompilerar källkoden i src/main/java och skapa klass filer i target.
 2. Clean:
 Jag kör clean genom maven project av Intellij, under Lifecycle, kör clean.
 Den här kommandoren tog bort katalog target, då tog den bort alla class filerna också.
 3. javadoc:
 Jag kör javadoc genom maven project av Intellij, under Plugins -> javadoc -> javadoc:javadoc
-Den här kommandoren skapade en katalog site under target. Därför kör jag javadoc,
+Den här kommandot skapade en katalog site under target. Därför kör jag javadoc,
 då kommer compile har kört genom också.
 Under site hitta jag en fil index.html, denna fil kan man öppna i en webbläsare
 för att titta på Javadoc som man har skrivit i klasserna.
 4. Test:
 Jag kör test genom maven project av Intellij, under Lifecycle, kör test.
-Den här kommando kan kompilera alla java klasser, sent köra alla test som finns.
+Den här kommandot kan kompilera alla java klasser automatisk om man har int kompilerat innan, sent köra alla enhetstester som finns.
 Den också skapat en katalog surefire-reports som finns report av alla test cases.
-5. 
+5. Rapport för testerna:
+Den filen syns efter man har kört test kommandot och informerar att test lyckas eller inte.
+Men jag vill skapa en egen report då kör jag surefire-report:report under surefire-report under
+Plugins under Library Maven project.
+Så nu har jag en länk till webbläsare <>surefire-report.html kan öppna och se test-report i en webbläsare.
+6. 
