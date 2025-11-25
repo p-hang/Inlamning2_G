@@ -19,4 +19,6 @@ Den filen syns efter man har kört test kommandot och informerar att test lyckas
 Men jag vill skapa en egen report då kör jag surefire-report:report under surefire-report under
 Plugins under Library Maven project.
 Så nu har jag en länk till webbläsare <>surefire-report.html kan öppna och se test-report i en webbläsare.
-6. 
+6. Paketering:
+Under Library maven project, Lifecycle kör package, då kommer project Maven kompilerar, testar (även man har inte kompilerat eller testat)
+och skapar JAR i target/ som Library-1.0-SNAPSHOT.jar.
