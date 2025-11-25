@@ -8,7 +8,7 @@ Den här kommandoren tog bort katalog target, då tog den bort alla class filern
 Jag kör javadoc genom maven project av Intellij, under Plugins -> javadoc -> javadoc:javadoc
 Den här kommandot skapade en katalog site under target. Därför kör jag javadoc,
 då kommer compile har kört genom också.
-Under site hitta jag en fil index.html, denna fil kan man öppna i en webbläsare
+Under site -> apidocs -> se hitta jag en fil index.html, denna fil kan man öppna i en webbläsare
 för att titta på Javadoc som man har skrivit i klasserna.
 4. Test:
 Jag kör test genom maven project av Intellij, under Lifecycle, kör test.
@@ -22,3 +22,4 @@ Så nu har jag en länk till webbläsare <>surefire-report.html kan öppna och s
 6. Paketering:
 Under Library maven project, Lifecycle kör package, då kommer project Maven kompilerar, testar (även man har inte kompilerat eller testat)
 och skapar JAR i target/ som Library-1.0-SNAPSHOT.jar.
+
